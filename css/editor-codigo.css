@@ -1,0 +1,60 @@
+/* Editor de código (Compilador e Atividades) */
+.ec-editor .CodeMirror {
+    height: 340px;
+    border: 1px solid #d1d3e2;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: Consolas, "Courier New", monospace;
+}
+.ec-editor.ec-grande .CodeMirror { height: 440px; }
+
+.ec-entrada {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 14px;
+}
+
+.ec-terminal {
+    background: #1e1e2e;
+    color: #e0e0e0;
+    border-radius: 6px;
+    padding: 12px 14px;
+    min-height: 80px;
+    font-size: 14px;
+}
+.ec-terminal pre {
+    color: inherit;
+    margin: 0 0 8px;
+    white-space: pre-wrap;
+    word-break: break-word;
+    font-family: Consolas, "Courier New", monospace;
+}
+.ec-terminal-titulo { font-weight: 700; margin-bottom: 8px; }
+.ec-terminal.ec-sucesso .ec-terminal-titulo { color: #5ee6a8; }
+.ec-terminal.ec-erro .ec-terminal-titulo { color: #ff8a80; }
+.ec-terminal .ec-msg-erro { color: #ffb4a9; }
+.ec-terminal .ec-vazio { color: #9a9ab0; font-style: italic; }
+.ec-terminal-placeholder { color: #9a9ab0; }
+
+/* Resultado da correção */
+.ec-teste { border-left: 4px solid #e3e6f0; padding: 8px 12px; margin-bottom: 8px; background: #f8f9fc; border-radius: 4px; }
+.ec-teste.ok { border-left-color: #1cc88a; }
+.ec-teste.falhou { border-left-color: #e74a3b; }
+.ec-teste pre {
+    background: #fff; border: 1px solid #e3e6f0; border-radius: 4px;
+    padding: 6px 8px; margin: 4px 0 0; white-space: pre-wrap; font-size: 13px;
+}
+.ec-exemplo pre {
+    background: #f8f9fc; border: 1px solid #e3e6f0; border-radius: 4px;
+    padding: 8px; margin: 0; white-space: pre-wrap;
+}
+
+/* Lista de atividades */
+.atv-card { transition: transform .1s, box-shadow .1s; color: inherit; }
+.atv-card:hover { transform: translateY(-2px); text-decoration: none; color: inherit; box-shadow: 0 .5rem 1rem rgba(58,59,69,.2) !important; }
+.atv-numero {
+    width: 42px; height: 42px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; background: #eaecf4; color: #4e73df; flex: 0 0 42px;
+}
+.atv-numero.feita { background: #1cc88a; color: #fff; }
+.atv-numero.tentou { background: #f6c23e; color: #fff; }

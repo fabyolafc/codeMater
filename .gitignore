@@ -1,0 +1,16 @@
+# Configuração com senhas — nunca enviar
+.env
+.env.local
+.env.producao
+
+# Banco com dados de usuários
+code_master.sql
+
+# Arquivos gerados em tempo de execução
+writable/cache/*
+writable/logs/*
+writable/session/*
+writable/debugbar/*
+!writable/*/index.html
+
+desktop.ini
