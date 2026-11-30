@@ -1,16 +1,51 @@
-# Configuração com senhas — nunca enviar
+#--------------------------------------------------------------------
+# ARQUIVOS SENSÍVEIS — nunca enviar para o GitHub
+#--------------------------------------------------------------------
+
+# Configuração com senhas (banco de dados e e-mail)
 .env
-.env.local
-.env.producao
+.env.*
+!.env.example
 
-# Banco com dados de usuários
+# Backups do banco (contêm dados dos usuários)
 code_master.sql
+*.sql.bak
+*.sql.gz
+backup*.sql
 
-# Arquivos gerados em tempo de execução
+# Chaves e certificados
+*.key
+*.pem
+*.p12
+*.pfx
+
+#--------------------------------------------------------------------
+# ARQUIVOS GERADOS PELO SISTEMA
+#--------------------------------------------------------------------
+
+# Cache, logs, sessões e debug do CodeIgniter
 writable/cache/*
 writable/logs/*
 writable/session/*
 writable/debugbar/*
+writable/uploads/*
 !writable/*/index.html
 
+# Imagens enviadas pelos professores no quiz
+img/quiz/*
+!img/quiz/.htaccess
+!img/quiz/.gitkeep
+
+#--------------------------------------------------------------------
+# OUTROS
+#--------------------------------------------------------------------
+
+# Executáveis e instaladores
+*.exe
+
+# Arquivos do sistema e do editor
 desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
