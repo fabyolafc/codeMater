@@ -85,9 +85,11 @@ class Reset extends BaseController
             $email = \Config\Services::email();
             $email->setFrom(config('Email')->SMTPUser, 'CodeMaster');
             $email->setTo($mail);
-            $email->setSubject('Recuperação de Senha');
-            $email->setMessage('<h3>Olá! </h3> <p>Clique <a href="' . $resetToken . '">neste link</a>' . ' para redefinir a sua senha.
-            Se você não solicitou uma redefinição de senha pode ignorar este email.</p>');
+            $email->setSubject('CodeMaster - Recuperação de Senha');
+            $email->setMessage('<h3>Olá!</h3> <p>Recebemos um pedido para redefinir a sua senha no <strong>CodeMaster</strong>.</p>
+            <p>Clique <a href="' . $resetToken . '">neste link</a> para criar uma nova senha.</p>
+            <p>Se você não solicitou a redefinição, pode ignorar este e-mail.</p>
+            <p>Equipe CodeMaster</p>');
 
             if ($email->send()) {
                 // E-mail enviado com sucesso
